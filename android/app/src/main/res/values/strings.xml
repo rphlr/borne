@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Borne</string>
+    <string name="subtitle">Balise réseau — crée un Wi-Fi local sans Internet, sans carte SIM</string>
+    <string name="steps">1. Touchez « Créer le réseau »\n2. Connectez l\'ordinateur à ce réseau (ou faites scanner le QR par l\'iPhone)\n3. Ouvrez Borne sur l\'ordinateur et scannez son QR avec ce téléphone</string>
+    <string name="idle">Réseau arrêté</string>
+    <string name="starting">Création du réseau…</string>
+    <string name="running">✓ Réseau actif — sans Internet, c\'est normal</string>
+    <string name="start">Créer le réseau</string>
+    <string name="stop">Arrêter le réseau</string>
+    <string name="network_label">Réseau Wi-Fi</string>
+    <string name="password_label">Mot de passe</string>
+    <string name="qr_desc">QR code de connexion Wi-Fi</string>
+    <string name="qr_hint">iPhone / Android : scanner avec l\'appareil photo pour rejoindre</string>
+    <string name="keep_open">⚠️ Gardez cette app ouverte : le réseau s\'arrête si elle passe en arrière-plan.</string>
+    <string name="enable_location">Activez la localisation (exigence Android pour créer un réseau local), puis réessayez.</string>
+    <string name="permission_denied">Permission refusée — impossible de créer le réseau.</string>
+    <string name="failed">Échec : %1$s</string>
+    <string name="err_no_channel">aucun canal Wi-Fi disponible</string>
+    <string name="err_generic">erreur système Wi-Fi</string>
+    <string name="err_incompatible">mode incompatible (hotspot déjà actif ?)</string>
+    <string name="err_disallowed">interdit par la configuration de l\'appareil</string>
+</resources>

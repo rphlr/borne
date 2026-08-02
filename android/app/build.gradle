@@ -1,0 +1,30 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace "ch.mediasmart.borne"
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "ch.mediasmart.borne"
+        minSdkVersion 26
+        targetSdkVersion 36
+        versionCode 1
+        versionName "0.1.0"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
+
+dependencies {
+    // QR rendering only; the app has no network code at all.
+    implementation 'com.google.zxing:core:3.5.3'
+}

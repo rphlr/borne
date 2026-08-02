@@ -1,0 +1,13 @@
+{
+  "name": "borne",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev:web": "pnpm --filter @borne/web dev",
+    "build:web": "pnpm --filter @borne/web build",
+    "dev:desktop": "pnpm --filter @borne/desktop dev",
+    "build:desktop": "pnpm --filter @borne/desktop build",
+    "tauri": "pnpm --filter @borne/desktop tauri",
+    "server": "cargo run -p borne-server --"
+  }
+}

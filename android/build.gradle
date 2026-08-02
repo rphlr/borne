@@ -1,0 +1,24 @@
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.13.0'
+    }
+}
+
+// The repo lives on an exFAT external volume where macOS spawns AppleDouble
+// "._*" files that break AGP's resource parser; build on the internal disk.
+def borneBuildRoot = new File(System.getProperty('user.home'), '.borne-build/android')
+allprojects {
+    buildDir = new File(borneBuildRoot, project.path.replace(':', '/'))
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+tasks.register("clean", Delete) {
+    delete borneBuildRoot
+}
